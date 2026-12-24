@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000"><title>Barbearia Oliveira — Agende seu horário</title>
+<meta name="description" content="Barbearia Oliveira: corte e barba com hora marcada. Agende online.">
+<link rel="icon" href="/img/logo.jpg"><link rel="apple-touch-icon" href="/img/logo.jpg"><link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="top">
+  <a href="#inicio" class="brand"><img data-logo src="/img/logo.jpg" alt="Barbearia Oliveira"></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+  <nav><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#avaliacoes">Avaliações</a><a href="#contato">Contato</a>
+    <button class="link" id="account">Entrar</button><button class="btn small" data-book>Agendar</button></nav>
+</header>
+<main>
+<section id="inicio" class="hero">
+  <div class="blobs" aria-hidden="true"><b></b><b></b></div>
+  <div class="hero-text">
+    <img data-logo class="hero-logo tilt" src="/img/logo.jpg" alt="Logo Barbearia Oliveira">
+    <h1 data-s="headline"></h1><p data-s="subheadline"></p>
+    <div class="row"><button class="btn" data-book>AGENDAR HORÁRIO</button><a class="btn ghost" data-wa="Olá! Quero agendar um horário na Barbearia Oliveira.">AGENDAR PELO WHATSAPP</a></div>
+  </div>
+  <figure class="hero-media tilt parallax"><img id="heroImg" alt="Ambiente da barbearia" src="/img/logo.jpg"></figure>
+</section>
+
+<section id="sobre"><h2 class="reveal">A barbearia</h2>
+  <p class="lead reveal" data-s="about"></p><ul id="diffs" class="cards"></ul>
+  <div class="layers reveal"><img class="parallax" src="/img/logo.jpg" alt="Barbeiro em atendimento" loading="lazy">
+    <div class="spot" tabindex="0" aria-label="Passe o dedo para revelar as cores"><img src="/img/logo.jpg" alt="Cadeiras da barbearia" loading="lazy"><img class="top-img" src="/img/logo.jpg" alt="" loading="lazy"></div></div>
+  <div id="team" class="cards"></div>
+</section>
+
+<section id="servicos"><h2 class="reveal">Serviços e preços</h2><div id="services" class="cards"></div>
+  <p class="center"><a class="btn ghost" data-wa="Olá! Tenho uma dúvida sobre os serviços.">TIRAR DÚVIDAS</a></p></section>
+
+<section id="cine"><div class="cine-frame"><video id="video" muted loop playsinline preload="metadata" hidden></video><img id="cineImg" src="/img/logo.jpg" alt="" loading="lazy"><h2>Entre. Sente-se.<br><em>Saia renovado.</em></h2></div></section>
+
+<section class="diagonal" aria-hidden="true"><div id="strip"></div></section>
+
+<section id="galeria"><h2 class="reveal">Galeria</h2><div id="filters" class="chips"></div><div id="gallery" class="grid"></div></section>
+
+<section id="avaliacoes"><h2 class="reveal">Quem já passou por aqui</h2><div id="reviews" class="cards"></div></section>
+
+<section id="contato"><h2 class="reveal">Localização e contato</h2>
+  <div class="cards"><div class="card reveal" id="info"></div><div class="card reveal"><h3>Horário de funcionamento</h3><ul id="hours" class="plain"></ul></div></div>
+  <div id="map"></div>
+  <p class="center"><a class="btn" data-wa="Olá! Gostaria de falar com a Barbearia Oliveira.">FALAR COM A BARBEARIA</a></p></section>
+</main>
+<footer><img data-logo src="/img/logo.jpg" alt="Barbearia Oliveira"><p id="foot"></p>
+  <p class="row"><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a><a href="/admin">Área da equipe</a></p>
+  <p id="social" class="row"></p><small>© <span id="year"></span> Barbearia Oliveira. Todos os direitos reservados.</small></footer>
+<a class="fab" data-wa="Olá! Vim pelo site da Barbearia Oliveira." aria-label="WhatsApp">WhatsApp</a>
+<svg width="0" height="0" aria-hidden="true"><filter id="liquid"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="2" result="n"><animate attributeName="baseFrequency" dur="6s" values="0.012 0.03;0.02 0.05;0.012 0.03" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="12"/></filter></svg>
+<script src="/common.js"></script><script src="/site.js"></script>
+</body></html>
